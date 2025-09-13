@@ -1,0 +1,17 @@
+# Compilación
+build/
+managed_components/
+CMakeFiles/
+CMakeCache.txt
+*.map
+*.bin
+*.elf
+*.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Configs locales
+sdkconfig.old
